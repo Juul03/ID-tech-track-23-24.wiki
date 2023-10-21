@@ -1,4 +1,4 @@
-# Excercises
+# 💪 Excercises
 Things to remember:
 * parsInt() - to convert string to integer (whole numbers)
 * charAt(0) - select te first character of a word
@@ -18,7 +18,7 @@ Things to remember:
                 }
 ```
 
-# SVG
+# 🎱 SVG
 **_Scalable Vector Graphics_**
 
 Made my first own SVG: [Rolling pool bal](https://codepen.io/Juul03/pen/wvNwPje)
@@ -52,7 +52,7 @@ _...and many more, but those above are the ones I used for the excercise_
 ```
 
 
-# Brainstorm subjects
+# 🧠 Brainstorm subjects
 ## Idea generation
 The subject of the datavisualisation must be something exciting and fun to work on for me. The following concepts crossed my mind:
 * Miffy
