@@ -22,7 +22,8 @@ Things to remember:
 **_Scalable Vector Graphics_**
 
 Made my first own SVG: [Rolling pool bal](https://codepen.io/Juul03/pen/wvNwPje)
-![bal](https://github.com/Juul03/ID-tech-track-23-24/assets/118166691/d0984f78-9b81-41cd-9aaf-98c2e112ce13)
+
+<img src="https://github.com/Juul03/ID-tech-track-23-24/assets/118166691/d0984f78-9b81-41cd-9aaf-98c2e112ce13" width="10%">
 
 ## html tags you can use for shapes:
 ``` html
