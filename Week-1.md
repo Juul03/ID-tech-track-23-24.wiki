@@ -58,10 +58,12 @@ The subject of the datavisualisation must be something exciting and fun to work 
 
 I have also searched for some random API's on de public API list on Github for some inspiration. There I found the following subject:
 * [Fruityvice - API with information about all different kinds of fruits](https://www.fruityvice.com/#1) - static
+
 Idea: Create an interactive tool to make smoothie bowls. Select the fruits you want in it, and it appears on the screen in a visual representation of a bowl with sliced fruit. Besides, add visual information about the vitamins, calories en energy levels of the created bowl and how to make it even healthier or better! Maybe add a function were people can fill in their needs in calories, vitamins, etc. and the desktop generates a bowl that suits your needs. 
 * [TheCocktailDB - API with cocktail recipies](https://www.thecocktaildb.com/api.php) - static
 * [Disney - API with info about Disney movies and characters ](https://disneyapi.dev/) - static - unfortunately not working anymore
 * [Disney world incidents - csv](https://www.kaggle.com/datasets/aaronjones32/universalwdw-incident-data-20022022) - static
+
 Idea: Create an interactive map that shows the incidents over time. The map shows the theme park with the different districts and colors darker in the aerias where more incidents seem to happen. Possible to click a play button so you can see changes happen over the year. Also add a filter system to filter on the type of incidents, such as "broken something", "dizzyness", "vommitting", "death" etcetera. Besides that, show graphs of different age groups and what type of incidents occure the most on them. Also, on which attraction do most incidents happen? Which accidents lead to death and why?
 
 
