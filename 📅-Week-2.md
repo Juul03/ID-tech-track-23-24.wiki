@@ -46,10 +46,44 @@ When trying to install Sveltekit, I run into a couple of problems. At first, whe
 $ npm create svelte@latest my-app
 ``
 
-Struggles with git bash, didnt excecute the command and gives a lot of errors. Tried it in powershell and that did work!
+![image](https://github.com/Juul03/ID-tech-track-23-24/assets/118166691/3bde2e6c-0899-4752-9598-eb69df479cf5)
 
-Daarna: d3 installeren en een barchart porberen te plotten van voorbeeldcode
+After trying a couple of times, chatgpt advised me to run the command in another CLI, such as powershell. I tried it and it did work!
 
-Barchart importeren lukte eerst niet, Code werd ook niet gecolor coded. Toen maar barchart gelijk op de pagina gezet, dat lukte wel. Toen de svelte extensie toegevoegd
+Okay, sveltekit is installed, now I need to make a bar chart for just a test. I used [the following bar chart code](https://svelte.dev/examples/bar-chart) on the Svelte website to generate a barchart
 
-Achter gekomen dat import met hoofdletter moet en de tag op de pagina ook, ander ziet hij het als een html element. Dat gefixt en toen werkte het!
+This chart needed d3 to function. So I run the command:
+```bash
+npm install d3
+```
+I copied the code of the barchart and pasted it in the components folder. When I tried to import it on the page, it didnt work. And I couldn't figure it out at first. Then I pasted the whole barchart directly on the page, to see if something is wrong with the code itself, that was not the case. Then it should be error I caused. 
+
+Now it also appeared that the svelte code wasn't color coded in Visual Studio Code, so I couldnt really see the errors etc. I installed the extension for svelte and now the problem appeared in the error console:
+"Components which don't start with a capital letter, will be seen as a html element"
+
+So that was the problem I was facing. I fixed it by adding a capitalized letter and the barchart showed up!
+**Wrong**
+```svelte
+<script>
+	import testBarchart from '../components/test.svelte';
+</script>
+
+<testBarchart/>
+```
+**Right**
+```svelte
+<script>
+	import TestBarchart from '../components/test.svelte';
+</script>
+
+<TestBarchart/>
+```
+
+In addition, I added a general styling css in the static map and changed the font-family and background color. To adjust the styling of the barchart, I changed the styling in the component itself.
+
+## Things I have learned to remember
+* Use powershell if bash fucks you up
+* Use a capitale letter as the first letter when naming import components
+
+# Questions
+* Do I need to make a folder in my "tech-track-23-24" repository (f.e. "my-app") to run my svelte in there, or do I need the whole repository to be the svelte app?
