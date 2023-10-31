@@ -39,3 +39,17 @@ Cons:
 
 ## Conclusion
 In summary, SvelteKit's simplicity, performance, and comprehensive features make it an attractive choice for beginners, such as me. It offers an efficient learning curve and an opportunity to work with modern and performant technology from the start of my web development journey.
+
+# Sveltekit installation
+When trying to install Sveltekit, I run into a couple of problems. At first, when I entered the following command, I received an error back in git bash:
+``bash
+$ npm create svelte@latest my-app
+``
+
+Struggles with git bash, didnt excecute the command and gives a lot of errors. Tried it in powershell and that did work!
+
+Daarna: d3 installeren en een barchart porberen te plotten van voorbeeldcode
+
+Barchart importeren lukte eerst niet, Code werd ook niet gecolor coded. Toen maar barchart gelijk op de pagina gezet, dat lukte wel. Toen de svelte extensie toegevoegd
+
+Achter gekomen dat import met hoofdletter moet en de tag op de pagina ook, ander ziet hij het als een html element. Dat gefixt en toen werkte het!
