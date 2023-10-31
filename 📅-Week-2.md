@@ -62,6 +62,7 @@ Now it also appeared that the svelte code wasn't color coded in Visual Studio Co
 "Components which don't start with a capital letter, will be seen as a html element"
 
 So that was the problem I was facing. I fixed it by adding a capitalized letter and the barchart showed up!
+
 **Wrong**
 ```svelte
 <script>
