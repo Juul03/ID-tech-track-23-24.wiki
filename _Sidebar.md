@@ -7,7 +7,7 @@
 
 
 ## [📅 Week 2 - Exploring fase](https://github.com/Juul03/ID-tech-track-23-24/wiki/📅-Week-2)
-* Sveltekit vs Vite
+* [Sveltekit vs Vite](https://github.com/Juul03/ID-tech-track-23-24/wiki/%F0%9F%93%85-Week-2#sveltekit-vs-vite)
 * Excercises
 * 🧑🏾‍🤝‍🧑🏼 [Target audience]()
 * 🍃 [Look & Feel]()
