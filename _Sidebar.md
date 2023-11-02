@@ -6,7 +6,7 @@
 * 🧠[ Brainstorm subjects](https://github.com/Juul03/ID-tech-track-23-24/wiki/%F0%9F%93%85-Week-1#-brainstorm-subjects)
 
 
-## [📅 Week 2 - Exploring fase](https://github.com/Juul03/ID-tech-track-23-24/wiki/-Week-2)
+## [📅 Week 2 - Exploring fase](https://github.com/Juul03/ID-tech-track-23-24/wiki/Week-2)
 * Sveltekit vs Vite
 * Excercises
 * 🧑🏾‍🤝‍🧑🏼 [Target audience]()
