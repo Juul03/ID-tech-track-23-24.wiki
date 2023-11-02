@@ -1,0 +1,1 @@
+Julia Hoek | 500865742 | Minor Information Design Tech-Track | studiejaar 23/24
