@@ -25,7 +25,7 @@ After the first visualisation brainstorm, I tried to think about ways to add val
 
 ### A bar chart that shows the amount of incident per year
 * hover over the bars to see the dividence on type of accident, or maybe filter on incidents per year on a specific age group, male or female, etc.
-* Maybe add a line chart in the bar chart that shows the amount of rides in total. Maybe there are more and more rides over the year and also more incidents seem to happen. In proportion to the rides, the incidents stay the same.
+* Maybe add a line chart in the bar chart that shows the amount of rides in total. Maybe there are more and more rides over the years and also more incidents seem to happen. In proportion to the rides, the incidents stay the same.
 
 ## First visualization ideas in sketch
 <img src="https://github.com/Juul03/ID-tech-track-23-24/assets/118166691/dda47fda-ee5c-46c1-869c-a4467638729e" width="45%" alt="incident heat map sketch">
@@ -39,4 +39,4 @@ Those first ideas could be great as a starter, but what are the actual goals I w
 * Show the most dangerous themes/rides that lead to death
 
 ## Things to consider
-* Some people have an accident because of an underlying condition or a already diagnosed condition
+* Some people have an accident because of an underlying condition or an already diagnosed condition
