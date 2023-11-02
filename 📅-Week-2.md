@@ -81,7 +81,8 @@ So that was the problem I was facing. I fixed it by adding a capitalized letter 
 ```
 
 In addition, I added a general styling css in the static map and changed the font-family and background color. To adjust the styling of the barchart, I changed the styling in the component itself. This lead to this beautiful datavisualisation:
-<img src="https://github.com/Juul03/ID-tech-track-23-24/assets/118166691/d186a908-0ebe-4b77-8101-d0e478e93e2c" width="50%">
+
+<img src="https://github.com/Juul03/ID-tech-track-23-24/assets/118166691/d186a908-0ebe-4b77-8101-d0e478e93e2c" width="60%">
 
 ## Things I have learned to remember
 * Use powershell if bash fucks you up
