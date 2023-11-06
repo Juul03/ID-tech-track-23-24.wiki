@@ -4,7 +4,9 @@ This week started with an introduction to d3 and exploring options with a barcha
 ## Setting up the environment
 To get started with the basics of d3, I tried to set-up a mini boilerplate that makes it easy and lightweight to practice with little aspects. 
 I used the following set-up:
+
 ![testbarchart set-up](https://github.com/Juul03/ID-tech-track-23-24/assets/118166691/ee65cbf0-dad6-4104-9256-a85ee0f9daf2)
+
 
 Naturally, I wanted to use d3, so i tried to import it in my script.js with the following code:
 ```js
@@ -53,7 +55,9 @@ const rects = d3.select('#svg')
   .attr('fill', 'blue')
   .attr('stroke', 'black');
 ```
+
 **The endresult**
+
 <img src="https://github.com/Juul03/ID-tech-track-23-24/assets/118166691/76f99987-9c58-42a1-848b-1f3340bd6c49" height="600px">
 
 # Trying to convert my csv to json
