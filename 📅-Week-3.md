@@ -1,7 +1,60 @@
 # Class
 This week started with an introduction to d3 and exploring options with a barchart.
 
-ADD WORK HERE 
+## Setting up the environment
+To get started with the basics of d3, I tried to set-up a mini boilerplate that makes it easy and lightweight to practice with little aspects. 
+I used the following set-up:
+![testbarchart set-up](https://github.com/Juul03/ID-tech-track-23-24/assets/118166691/ee65cbf0-dad6-4104-9256-a85ee0f9daf2)
+
+Naturally, I wanted to use d3, so i tried to import it in my script.js with the following code:
+```js
+import * as d3 from 'd3';
+```
+This didn't work, because there is no server
+
+After that, I tried with the specific path
+```js
+import * as d3 from 'node_modules/d3/dist/d3.js';
+```
+That didn't work either, still because of the server
+
+The teacher (Vincent Vijn) was really smart and came up with a solution. By adding the following code in the HTML document:
+```html
+    <script src="node_modules/d3/dist/d3.js"></script>
+    <script src="scripts.js"></script>
+```
+Now the module is accesible in the javascript file.
+
+Later on, it could be even fancier, by changing the code in the HTML document to this:
+```html
+<script type='module' src="scripts.js"></script>
+```
+and just use the import statement in the js file as usual, but with the specified path:
+```js
+import * as d3 from 'node_modules/d3/dist/d3.js';
+```
+
+And with that being said, the following barchart was created with this code using the d3 library:
+```js
+const dataArray = [10, 30, 80, 50, 25, 60];
+
+// Get the SVG width
+const svgWidth = parseInt(d3.select('#svg').style('width'), 10);
+
+// Select the SVG and bind the data
+const rects = d3.select('#svg')
+  .selectAll('rect')
+  .data(dataArray)
+  .join('rect')
+  .attr('x', (d, i) => (i * (svgWidth / dataArray.length)))
+  .attr('width', svgWidth / dataArray.length - 10)
+  .attr('y', 10) // Define 'y' position
+  .attr('height', d => d)
+  .attr('fill', 'blue')
+  .attr('stroke', 'black');
+```
+**The endresult**
+<img src="https://github.com/Juul03/ID-tech-track-23-24/assets/118166691/76f99987-9c58-42a1-848b-1f3340bd6c49" height="600px">
 
 # Trying to convert my csv to json
 My original data is a csv file. I wanted to convert it to JSON and tried 2 different things
