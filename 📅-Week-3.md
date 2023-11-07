@@ -136,3 +136,28 @@ node csvToJsonConverter.js
 ```
 
 # Final idea generation
+At first, I wanted to focus on weird or stupid incidents in Disney/Universal Orlando. After having a closer look at my dataset, I discovered that the type of incidents are mostly not that weird and they are all described differently, which makes it hard to filter the odd ones out. Now I needed a new and more specific idea. I came up with the following two ideas:
+1. Focus on type of incidents happening over the years. Make it interactive by letting the user choose to see the type of accidents or the theme of the park/ rides. Also make a filter option to filter on incidents which happened to people with a pre-existing condition **Charttypes** - Steamgraph or linechart
+
+**First visual sketches**
+
+<img src="https://github.com/Juul03/ID-tech-track-23-24/assets/118166691/73e917d3-d228-445b-a39d-05079f39646e" width="25%">
+
+2. Focus on (type of) incidents per gender. Show which type of incidents happen the most on male and female, also consider showing the age group. Make it interactive by filtering on different rides, themes.
+
+**First visual sketches**
+
+<img src="https://github.com/Juul03/ID-tech-track-23-24/assets/118166691/0715fbfc-4e8a-4e89-88ec-108166a019f3" width="25%">
+<img src="https://github.com/Juul03/ID-tech-track-23-24/assets/118166691/7702914b-a965-4a41-b689-b835528cf42f" width="25%">
+
+## Chosen Idea - Difference in type of incidents between Male and Female guests in the Walt Disney World/Universal of Orlando between 2002 and 2022
+Goals of the visualisation:
+* Show the difference in type of incidents between male and female
+* Show which gender/age groups are most likely to have a type of incidents
+* Make it engaging by letting the user interact with the data
+
+Interaction idea 1 - Fill in form
+When you first land on the page, the user is asked to fill in their gender and age group. When selected, the user gets to see which incident is most likely to happen to him, in which ride and in which theme of the park.
+Example: "You are most likely to _break your hip_ in the _Toy Story Midway Mania_ in _Hollywood Studios_. Wanna see more incidents that are likely to happen to you?"
+
+Note: Make it possible to change the ride or theme manually on the second screen. This makes it possible to explore more data and let the users who are more familiar with the themes and rides choose the ones they are the most exited about.
