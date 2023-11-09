@@ -60,6 +60,27 @@ const rects = d3.select('#svg')
 
 <img src="https://github.com/Juul03/ID-tech-track-23-24/assets/118166691/76f99987-9c58-42a1-848b-1f3340bd6c49" height="600px">
 
+## Step 2 - Scaling and axes
+On the next class, we focussed on scaling a chart. Scaling is usefull because:
+1. Data is flexible, so your chart should be too
+2. Big differences in data should not be an issue
+3. You shouldn't try to make the data fit in the area, the code should do it for you
+
+To practice with scaling, I upgraded my barchart with:
+* Coloring the data values with colorscalelinear and a colorscaleQuant
+* Adding a y-scale
+* Adding a x-scale
+* Adding axis on x (scaleband) and y (scalelinear)
+* Scaling the data (with the y and x scale) 
+* Defining the steps of the ticks
+* Adding a dotted line on the y-axis
+
+**Endresult**
+
+<img src="https://github.com/Juul03/ID-tech-track-23-24/assets/118166691/ef3f0dd8-e17e-4dd8-9218-6de232e2cdfc" width="50%">
+
+The code: [https://codepen.io/Juul03/pen/dyavZdr](https://codepen.io/Juul03/pen/dyavZdr)
+
 # Trying to convert my csv to json
 My original data is a csv file. I wanted to convert it to JSON and tried 2 different things
 1. Use google spreadsheets to generate an API
