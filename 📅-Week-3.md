@@ -171,7 +171,8 @@ At first, I wanted to focus on weird or stupid incidents in Disney/Universal Orl
 <img src="https://github.com/Juul03/ID-tech-track-23-24/assets/118166691/0715fbfc-4e8a-4e89-88ec-108166a019f3" width="25%">
 <img src="https://github.com/Juul03/ID-tech-track-23-24/assets/118166691/7702914b-a965-4a41-b689-b835528cf42f" width="25%">
 
-## Chosen Idea - Difference in type of incidents between Male and Female guests in the Walt Disney World/Universal of Orlando between 2002 and 2022
+## Chosen Idea
+**Difference in type of incidents between Male and Female guests in the Walt Disney World/Universal of Orlando between 2002 and 2022**
 Goals of the visualisation:
 * Show the difference in type of incidents between male and female
 * Show which gender/age groups are most likely to have a type of incidents
