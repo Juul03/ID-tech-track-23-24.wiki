@@ -1,0 +1,126 @@
+# Class - Geospatial data
+Good to know:
+* Countryborders are not the same on every map, because not all country aknowledge the existence of some countries
+* Choose a map that matches your data set, there are lots of maps to find which match with the CBS datasets for example.
+
+# Class - Data type Date
+Good to know:
+* There are lots of different date types, not only the American or English way, but also some people counting from the Creation of earth
+* The number of the month in a date object is defined in the same way as the position in an array. So the 0th month is the first: january
+* A date object is calculated in milliseconds from some date in 1970. Why? Because the thought it was usefull
+<img src="https://github.com/Juul03/ID-tech-track-23-24/assets/118166691/06b569de-d347-4c59-bcc1-65ddc72ccdc1" width="45%" alt="dateexcercise"/>
+<img src="https://github.com/Juul03/ID-tech-track-23-24/assets/118166691/d7975fd0-7fcc-49be-bba0-32b255de08e6" width="25%" alt="notes date"/>
+
+# Concept defining
+Now finally the form is working properly and the data is shown to the user, it is time to make a real datavisualisation. The user fills in their age at the beginning. I want a second datavisualisation that shows the type of incidents for their age group. To achieve this, I want a slider which selects their age group at first, which is calculated by getting the interval of their age minus 5 years and their age plus 5 years. If the user wants to explore more different age groups or broader, they can adjust the slider by themselfs.
+
+## Creating the slider
+I knew that the input type slider existed, so at first, I tried to make the slider to have the range of ages in the dataset and wanted to set the selected age to an interval. Then I discovered that that input type did not support an interval. It is possible to have 2 sliders and combine them to get an interval, but I was looking for 1 slider. Therefore I needed an npm package:
+
+```bash
+npm install noUiSlider
+```
+This slider has default styling, which can be imported in the style tag (or sheet)
+
+```html
+<style lang="scss">
+	@import '../../node_modules/nouislider/dist/nouislider.css';
+	#slider {
+        margin-top: 2.5rem;
+		width: 80%;
+        max-width:800px;
+		height: 20px;
+	}
+</style>
+```
+
+Further styling on the slider in css is overwritten by the default styling. Even with an !important statement, it is not added to the objects. When defining the styling on the element itself in javascript, it is possible to add more own specific styling.
+
+``` html
+<script>
+	let styleSlider = () => {
+		const handles = document.querySelectorAll('.noUi-handle');
+		const sliderInterval = document.querySelectorAll('.noUi-connect');
+
+		handles.forEach((handle) => {
+			handle.style.backgroundColor = 'var(--primary-color-light';
+			handle.style.border = '2px solid var(--primary-color';
+			handle.style.borderRadius = '50%';
+			handle.style.width = '2rem';
+			handle.style.height = '2rem';
+		});
+
+		sliderInterval.forEach((slider) => {
+			slider.style.backgroundColor = 'var(--accent-color)';
+		});
+	};
+</script>
+
+```
+
+I also want the slider to update the interval every time the user changes their age at the top form. This age is defined in another component so I needed to store it in an accesible file in the $lib. The code in the library looks like the following:
+
+```js
+import { writable } from 'svelte/store';
+
+export const incidentData = writable([]);
+export const formData = writable({
+    gender: 'preferNotToSay',
+    age: null
+});
+
+// Function to update formData in the store
+export function updateFormData(data) {
+    formData.set(data);
+}
+```
+
+In the main component, import the formData and write a function that updates the formdata in the library every time it changes
+
+```js
+import { formData as formDataStore, updateFormData } from '$lib/formDataStore';
+
+	let incidentData = [];
+
+	let formData = {
+		gender: 'preferNotToSay',
+		age: null
+	};
+
+	// Function to update the formData in the store
+	const updateFormDataInStore = () => {
+		updateFormData(formData);
+	};
+```
+
+Import the formdata in the second component and use it for the slider interval
+
+```js
+import { formData } from '$lib/formDataStore';
+
+	const logFormDataOnChange = () => {
+		// Subscribe to changes in the formData store
+		formData.subscribe((value) => {
+			const newAge = parseInt(value.age);
+			if (!isNaN(newAge)) {
+                                // Make an interval based on the age value with 5 years under and 5 years above
+				const newInterval = [newAge - 5, newAge + 5];
+
+				// Update the values of the slider
+				if (slider) {
+					slider.set(newInterval); // Set the new values for the slider
+					ageInterval = newInterval; // Update the ageInterval variable
+				}
+			}
+
+            filterDataByAgeInterval();
+		});
+	};
+
+```
+
+## Hierarchical visualisation
+The goal is to create an hierarchical visualisation, that shows the distribution of the type of incidents happened to the selected age group.
+
+
+
