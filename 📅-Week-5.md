@@ -128,4 +128,65 @@ The endresult:
 The goal is to create an hierarchical visualisation, that shows the distribution of the type of incidents happened to the selected age group.
 
 
+** Creating a border-radius**
+I wanted to add a border radius to the appended rectangles, so It would suit better with the Disney theme and font. At first, I tried this:
+
+```js
+				g
+					.append('rect')
+					.attr('fill', colorForIncidents)
+                    .attr('border-radius', '10px')
+					.attr('stroke', 'var(--primary-color)')
+					.attr('width', ({ x1, x0 }) => x1 - x0)
+					.attr('height', ({ y1, y0 }) => y1 - y0)
+```
+
+That did not work, I googled it and found out that border-radius is not an attribute on a rectangle. Instead, you need to use cx and cy, to define the radius
+
+```js
+				g
+					.append('rect')
+					.attr('fill', colorForIncidents)
+					.attr('stroke', 'var(--primary-color)')
+					.attr('width', ({ x1, x0 }) => x1 - x0)
+					.attr('height', ({ y1, y0 }) => y1 - y0)
+                    .attr('rx', 10)
+                    .attr('ry', 10)
+```
+
+** Filling the whole width **
+My treemap created, but it didnt reach to the full width of the svg. I did not really no why.
+
+<img src="https://github.com/Juul03/ID-tech-track-23-24/assets/118166691/56e076b0-4641-4535-95fa-70f2e37b7967" width="50%" alt="treemap"/>
+
+After a lot off trying, I figured it was something with the viewbox dimensions which were the following:
+
+```js
+	const svg = d3
+			.select('svg')
+			.attr('width', svgWidth)
+			.attr('height', svgHeight)
+			.attr(
+				'viewBox',
+				`0, 20, ${visualisationWidth}, ${visualisationHeight}`
+			)
+			.attr('style', 'max-width: 100%; height: auto; font: 10px sans-serif; overflow: visible;');
+```
+I was trying to switch the width and height for svgWidth and svgHeight, but that didn't help either. After a long and frustrating time trying to fix it, I found out that my variables were declared wrong....They were both declared with the svgWidth, instead of also the height
+
+```js
+		const svgWidth = screenWidth * 0.9;
+		const svgHeight = 500;
+		const visualisationWidth = svgWidth * 0.8;
+		const visualisationHeight = svgWidth * 0.8;
+
+		//Stupid, dont do this ^
+		// Rather do this 
+		const visualisationHeight = svgHeight * 0.8;
+
+```
+
+
+
+
 
