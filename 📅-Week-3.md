@@ -183,3 +183,7 @@ When you first land on the page, the user is asked to fill in their gender and a
 Example: "You are most likely to _break your hip_ in the _Toy Story Midway Mania_ in _Hollywood Studios_. Wanna see more incidents that are likely to happen to you?"
 
 Note: Make it possible to change the ride or theme manually on the second screen. This makes it possible to explore more data and let the users who are more familiar with the themes and rides choose the ones they are the most exited about.
+
+# Robert Spier - Interactive d3
+<img src="https://github.com/Juul03/ID-tech-track-23-24/assets/118166691/a2a1833b-f07b-46c5-8070-6b388427c896" width="45%" alt="Notes Robert Spier interactive d3" />
+
