@@ -119,6 +119,11 @@ import { formData } from '$lib/formDataStore';
 
 ```
 
+The endresult:
+
+![image](https://github.com/Juul03/ID-tech-track-23-24/assets/118166691/e0e16f93-5d50-4744-a344-89e102870dfe)
+
+
 ## Hierarchical visualisation
 The goal is to create an hierarchical visualisation, that shows the distribution of the type of incidents happened to the selected age group.
 
