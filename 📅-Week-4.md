@@ -88,3 +88,7 @@ const getDescriptionShort = (description) => {
 
 At first, it was kinda hard to define which words were all used in the dataset of course. So a lot of short descriptions ended on "other". I solved that to use the search option in the converted dataset and searched for "Other". Then I read the description and decided which keyword fits the best for that situation and added it in my csvToJsonConverter file. After doing that and running the converter again, a lot of short descriptions were defined anything better than "other". I kept doing this untill I only had 4 "others" left, those were really others, because the description was so short, I couldnt figure out what had happened. Examples: "Knee", "fx pelvis"
 
+<img src="https://github.com/Juul03/ID-tech-track-23-24/assets/118166691/81cd6645-1b7f-44a3-a769-a23a35715cd4" width="45%" alt="precisisng keywords, search for others and define the undefined ones"/>
+
+
+
