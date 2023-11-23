@@ -187,6 +187,7 @@ I was trying to switch the width and height for svgWidth and svgHeight, but that
 ```
 
 Fixed:
+
 <img src="https://github.com/Juul03/ID-tech-track-23-24/assets/118166691/2b35778d-e48a-498f-93f1-7231b0166c4b" width="50%" alt="fitted treemap"/>
 
 
