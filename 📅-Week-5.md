@@ -294,6 +294,13 @@ I want the treemap to scale as a whole when the filteredData is a smaller input 
 			.attr('width', (d) => (d.x1 - d.x0) * normalizedRatioData[d.data.incidentType])
 			.attr('height', (d) => (d.y1 - d.y0) * normalizedRatioData[d.data.incidentType])
 ```
+Result:
+
+<img src="https://github.com/Juul03/ID-tech-track-23-24/assets/118166691/0cb6cd1c-924b-4338-b94e-c0379b8f299f" width="45%" alt="">
+<img src="https://github.com/Juul03/ID-tech-track-23-24/assets/118166691/dd8e62b0-04ed-44dc-bff5-5959b583b4de" width="45%" alt="">
+
+The leaves scale, but the SVG (or the visualisation container g) needs to scale too, so the treemap stays compact. How? Do not know yet
+
 
 
 
