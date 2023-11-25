@@ -260,6 +260,41 @@ To stop that from happening, I wrote the following function, that checks if the 
 		}
 ```
 
+How to keep the color of the incident type the same, even when the data changes?
+```js
+// If you do this: the colors of the incicentype will be regenerated when types are growing or get added
+leaf
+			.append('rect')
+			.attr('fill', colorForIncidents)
+
+// Do this; in this way, you connect the data type with the color, 
+// so it stays consistent even when the size changes
+leaf
+			.append('rect')
+			.attr('fill', (d) => colorForIncidents(d.data.incidentType))
+
+```
+
+** Scaling the leaves **
+I want the treemap to scale as a whole when the filteredData is a smaller input than the whole incidentData. In this way, you could really see the growth over the different age groups. I tried scaling the leaves by making a function. This function gets the keys of the filteredData and devides that by the maxTotalIncidents, to get a ratio
+
+```js
+		// Make the filtereddata in ratio with all incidents
+		const normalizedRatioData = {}; // Object to hold normalized data
+		for (const key in data) {
+			// Normalize the values based on the maximum value
+			normalizedRatioData[key] = data[key] / maxTotalIncidents;
+		}
+
+		// and add it to the leaves rectangles like this
+		leaf
+			.append('rect')
+			.attr('fill', (d) => colorForIncidents(d.data.incidentType))
+			.attr('stroke', 'var(--primary-color)')
+			.attr('width', (d) => (d.x1 - d.x0) * normalizedRatioData[d.data.incidentType])
+			.attr('height', (d) => (d.y1 - d.y0) * normalizedRatioData[d.data.incidentType])
+```
+
 
 
 
