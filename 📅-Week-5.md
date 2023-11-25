@@ -190,5 +190,76 @@ Fixed:
 
 <img src="https://github.com/Juul03/ID-tech-track-23-24/assets/118166691/2b35778d-e48a-498f-93f1-7231b0166c4b" width="50%" alt="fitted treemap"/>
 
+# Deployment
+* INSERT NOTES
+
+To test if my application survives the build, I tried by running the following code:
+```bash
+npm run build
+```
+
+```bash
+npm run preview
+```
+
+When I tried to build my application, I got and error that my data could not be fetched. As I inspect the all the files and folders that get to the application, I could not find the output.js file either, so something was wrong there. I tried to add a line of code in the config to make the output.js file build in the application, but that did not help either:
+
+```js
+const adapterConfig = {
+  kit: {
+    adapter: adapter({
+      // Inlclude the output.json file in the build
+      assets: ['src/data/output.js'],
+    }),
+  },
+};
+```
+
+I figured that is had something to do with the "src" directory.
+
+Question - do I need to place the data in another directory? Or is my path just wrong when I fetch the json data?
+
+# Datavisualisatie - Daniël Staal - stichting CAS 
+* INSERT NOTES
+
+# Issues
+I have my treemap created. Now I want it to update whenever the user uses the slider to select a different interval.
+
+* INSERT IMG of code-flow
+
+I needed a formula that creates the chart initially with the whole dataset, but also when the user fills in their age in the form, or slides the slider, the treemap should update to that age interval. To achieve that, I wrote an extra function that updates the chart, and also it current variables:
+
+```js
+	// Function to update the chart with filtered data
+	const updateChart = () => {
+		filteredIncidentData = filterDataByAgeInterval();
+		filteredIncidentDataOccurences = countFilteredIncidentTypeOccurrences(filteredIncidentData);
+
+		createChart(filteredIncidentData);
+	};
+```
+
+After doing this, I found out that when the chart is updated, it draws the new chart elements above of the old ones. The visualisation was reaaaaaallly slow and it just does not need to look and work like that. I tried to figure it's cause by using the inspector. There I found out that the "g" element in the svg, which is the container of the visualisation elements, is appended to the svg everytime the chart is generated.
+
+```js
+const g = svg.append('g').attr('transform', `translate(${padding.left}, ${padding.top})`)
+```
+
+To stop that from happening, I wrote the following function, that checks if the g exists, and if not, append it, if so, do not append it and remove the elements inside it.
+
+```js
+// Check if 'g' element exists within SVG
+		let g = svg.select('g');
+
+		// If 'g' doesn't exist, create it
+		if (g.empty()) {
+			g = svg.append('g').attr('transform', `translate(${padding.left}, ${padding.top})`);
+		} else {
+			// If 'g' exists, clear its content before adding new content
+			g.selectAll('*').remove();
+		}
+```
+
+
 
 
