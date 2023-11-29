@@ -1,7 +1,9 @@
 # Class - Refactoring
+<img src="https://github.com/Juul03/ID-tech-track-23-24/assets/118166691/9c5253f4-b2f6-4c2e-8dcb-92191cde8a18" width="35%" alt=""/>
 
 ## Refactoring
-** Step 1 - Removing dead code **
+**Step 1 - Removing dead code** 
+
 This step includes deleting:
 * Code in comments
 * Unused code
@@ -32,7 +34,8 @@ Also I added TODO's with the todo tree extension from visual studio code. Those 
 // TODO: change the svg width and hjeight based on the sqaure root of the incidents leafes
 ```
 
-** Step 2 - change unsuitable function names **
+**Step 2 - change unsuitable function names**
+
 Some function names needed to be updated because they did not represent their initial behavior anymore.
 
 example:
@@ -78,7 +81,8 @@ example:
 	};
 ```
 
-** step 3 - Combine same functions **
+**step 3 - Combine same functions**
+
 Sometimes it can happen that 2 functions are written which are actually doing the same. I have 2 functions that are exactly the same. Those functions both count the incidentTypeOccurence, but both save them in a different const. They both return that const, so basically I do not even have to change a lot in my code, only removing one of the 2 functions, and replacing all the countFilteredIncidentTypeOccurrences(data) to the first functions name
 
 example
