@@ -90,3 +90,18 @@ In addition, I added a general styling css in the static map and changed the fon
 
 # Questions
 * Do I need to make a folder in my "tech-track-23-24" repository (f.e. "my-app") to run my svelte in there, or do I need the whole repository to be the svelte app?
+
+
+# 🧑🏾‍🤝‍🧑🏼 Target Audience
+The incident matcher is an application whereby people who are in for a laugh can match the type of incident they are most likely to overcome when attending to Disney/Universal studios Orlando, Florida.
+
+The target Audience is a little complicated in this case, because it could be almost every age group and gender. What is important, is that it must attract people with a certain kind of humor, who find it funny that incidents happen to people, even if they sometimes are not that funny, such as a heart failure.
+
+First and foremost, I want to clarify that this application is not intended to make light of or mock individuals who have experienced real incidents. Such incidents are serious and deserve our respect. This application is solely created for entertainment purposes.
+
+# 🍃 Look and feel
+To get that Disney feel, I absolutely had to use the Waltograph Disney typography.
+
+# ✌️ Main interactions
+# 🎨 Interface
+
