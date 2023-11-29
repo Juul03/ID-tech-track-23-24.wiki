@@ -219,6 +219,8 @@ I figured that is had something to do with the "src" directory.
 
 Question - do I need to place the data in another directory? Or is my path just wrong when I fetch the json data?
 
+INSERT LINK TO WEEK 6 SOLUTION
+
 # Datavisualisatie - Daniël Staal - stichting CAS 
 * INSERT NOTES
 
