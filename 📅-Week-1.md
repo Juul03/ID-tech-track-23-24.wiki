@@ -68,4 +68,15 @@ Idea: Create an interactive tool to make smoothie bowls. Select the fruits you w
 
 Idea: Create an interactive map that shows the incidents over time. The map shows the theme park with the different districts and colors darker in the aerias where more incidents seem to happen. Possible to click a play button so you can see changes happen over the year. Also add a filter system to filter on the type of incidents, such as "broken something", "dizzyness", "vommitting", "death" etcetera. Besides that, show graphs of different age groups and what type of incidents occure the most on them. Also, on which attraction do most incidents happen? Which accidents lead to death and why?
 
+# 🧑🏾‍🤝‍🧑🏼 Target Audience
+The incident matcher is an application whereby people who are in for a laugh can match the type of incident they are most likely to overcome when attending to Disney/Universal studios Orlando, Florida.
 
+The target Audience is a little complicated in this case, because it could be almost every age group and gender. What is important, is that it must attract people with a certain kind of humor, who find it funny that incidents happen to people, even if they sometimes are not that funny, such as a heart failure.
+
+First and foremost, I want to clarify that this application is not intended to make light of or mock individuals who have experienced real incidents. Such incidents are serious and deserve our respect. This application is solely created for entertainment purposes.
+
+# 🍃 Look and feel
+To get that Disney feel, I absolutely had to use the Waltograph Disney typography.
+
+# ✌️ Main interactions
+# 🎨 Interface
