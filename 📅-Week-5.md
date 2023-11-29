@@ -191,7 +191,7 @@ Fixed:
 <img src="https://github.com/Juul03/ID-tech-track-23-24/assets/118166691/2b35778d-e48a-498f-93f1-7231b0166c4b" width="50%" alt="fitted treemap"/>
 
 # Deployment
-* INSERT NOTES
+<img src="https://github.com/Juul03/ID-tech-track-23-24/assets/118166691/9e409968-9f2c-4f4a-8b54-c624045e1f58" width="25%" alt="Deployment notes"/>
 
 To test if my application survives the build, I tried by running the following code:
 ```bash
@@ -222,12 +222,13 @@ Question - do I need to place the data in another directory? Or is my path just 
 INSERT LINK TO WEEK 6 SOLUTION
 
 # Datavisualisatie - Daniël Staal - stichting CAS 
-* INSERT NOTES
+<img src="https://github.com/Juul03/ID-tech-track-23-24/assets/118166691/2c840080-8cc5-481f-8715-86ab8cb7340a" width="25%" alt="Daniel staal notes"/>
+
 
 # Issues
 I have my treemap created. Now I want it to update whenever the user uses the slider to select a different interval.
 
-* INSERT IMG of code-flow
+<img src="https://github.com/Juul03/ID-tech-track-23-24/assets/118166691/b30ab566-d0b6-4f27-b573-d83381cf1bf4" width="25%" alt="Code flow"/>
 
 I needed a formula that creates the chart initially with the whole dataset, but also when the user fills in their age in the form, or slides the slider, the treemap should update to that age interval. To achieve that, I wrote an extra function that updates the chart, and also it current variables:
 
