@@ -26,10 +26,19 @@
 * 📒 [Rijkswaterstaat](https://github.com/Juul03/ID-tech-track-23-24/wiki/%F0%9F%93%85-Week-4/_edit#class---rijkswaterstaat)
 * ✏️ [Data editing - add short description](https://github.com/Juul03/ID-tech-track-23-24/wiki/%F0%9F%93%85-Week-4/_edit#data-editing)
 
-## [Week 5](https://github.com/Juul03/ID-tech-track-23-24/wiki/%F0%9F%93%85-Week-5)
+## [Week 5 - executing concept](https://github.com/Juul03/ID-tech-track-23-24/wiki/%F0%9F%93%85-Week-5)
 * 📒 [Class - geospatial data](https://github.com/Juul03/ID-tech-track-23-24/wiki/_new#class---geospatial-data)
 * 📒 [Class - Data type date](https://github.com/Juul03/ID-tech-track-23-24/wiki/_new#class---data-type-date)
+* ✂️ [Concept defining](https://github.com/Juul03/ID-tech-track-23-24/wiki/%F0%9F%93%85-Week-5#concept-defining)
+* 🌳 [Hierarchical visualisation (treemap)](https://github.com/Juul03/ID-tech-track-23-24/wiki/%F0%9F%93%85-Week-5#hierarchical-visualisation)
+* 🚀 [Deployment part 1](https://github.com/Juul03/ID-tech-track-23-24/wiki/%F0%9F%93%85-Week-5#deployment)
+* 📒 [Datavisualisatie Daniël Staal CAS](https://github.com/Juul03/ID-tech-track-23-24/wiki/%F0%9F%93%85-Week-5#datavisualisatie---dani%C3%ABl-staal---stichting-cas)
+* 🌳👿 [Treemap issues](https://github.com/Juul03/ID-tech-track-23-24/wiki/%F0%9F%93%85-Week-5#issues)
+
+## [Week 6 - finishing and polishing](https://github.com/Juul03/ID-tech-track-23-24/wiki/%F0%9F%93%85-Week-6)
+* ✏️ [Refactoring](https://github.com/Juul03/ID-tech-track-23-24/wiki/%F0%9F%93%85-Week-6#refactoring)
+* 🚀 [Deployment part 2](https://github.com/Juul03/ID-tech-track-23-24/wiki/%F0%9F%93%85-Week-6#deployment)
 ## Meta 
-* 🤓 [Feedback]()
+* 🤓 [Reflectie]()
 * 🍗 [Resources]()
-* 📒 [Notes]()
+<!-- Used d3 examples for treemap -->
