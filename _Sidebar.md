@@ -39,6 +39,6 @@
 * ✏️ [Refactoring](https://github.com/Juul03/ID-tech-track-23-24/wiki/%F0%9F%93%85-Week-6#refactoring)
 * 🚀 [Deployment part 2](https://github.com/Juul03/ID-tech-track-23-24/wiki/%F0%9F%93%85-Week-6#deployment)
 ## Meta 
-* 🤓 [Reflectie]()
-* 🍗 [Resources]()
+* 🤓 [Reflection](https://github.com/Juul03/ID-tech-track-23-24/wiki/reflection)
+* 🍗 [Resources](https://github.com/Juul03/ID-tech-track-23-24/wiki/resources)
 <!-- Used d3 examples for treemap -->
