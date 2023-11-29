@@ -9,10 +9,10 @@
 ## [Week 2 - Exploring fase](https://github.com/Juul03/ID-tech-track-23-24/wiki/📅-Week-2)
 * 💢 [Sveltekit vs Vite](https://github.com/Juul03/ID-tech-track-23-24/wiki/%F0%9F%93%85-Week-2#sveltekit-vs-vite)
 * ⛏️ [Concept digging](https://github.com/Juul03/ID-tech-track-23-24/wiki/Concept-digging)
-* 🧑🏾‍🤝‍🧑🏼 [Target audience]()
-* 🍃 [Look & Feel]()
-* ✌️ [Main interactions]()
-* 🎨 [Interface]()
+* 🧑🏾‍🤝‍🧑🏼 [Target audience](https://github.com/Juul03/ID-tech-track-23-24/wiki/%F0%9F%93%85-Week-2#-target-audience)
+* 🍃 [Look & Feel](https://github.com/Juul03/ID-tech-track-23-24/wiki/%F0%9F%93%85-Week-2#-look-and-feel)
+* ✌️ [Main interactions](https://github.com/Juul03/ID-tech-track-23-24/wiki/%F0%9F%93%85-Week-2#%EF%B8%8F-main-interactions)
+* 🎨 [Interface](https://github.com/Juul03/ID-tech-track-23-24/wiki/%F0%9F%93%85-Week-2#-interface)
 
 ## [Week 3 - Defining concept and d3 starter](https://github.com/Juul03/ID-tech-track-23-24/wiki/%F0%9F%93%85-Week-3)
 * 🔰 [d3 basics](https://github.com/Juul03/ID-tech-track-23-24/wiki/%F0%9F%93%85-Week-3#Class)
@@ -41,4 +41,3 @@
 ## Meta 
 * 🤓 [Reflection](https://github.com/Juul03/ID-tech-track-23-24/wiki/reflection)
 * 🍗 [Resources](https://github.com/Juul03/ID-tech-track-23-24/wiki/resources)
-<!-- Used d3 examples for treemap -->
