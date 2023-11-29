@@ -182,3 +182,94 @@ npm run compile
 
 Now the scss file is compiled to a css file everytime the scss file is saved with new changes. After compiling, I changed the link to the stylesheet in the head from generalstyles.scss to the compiled generalstyle.css and let Vercel build the application again. Now the styling works!
 
+
+# Tooltip issue fixed
+I wanted to add a tooltip on my treemap, that when users hover over a specific incident, the tooltip shows the full description that belongs to that incident. Unfortunately, the tooltip did not work at first, and I did not know why:
+
+```js
+// Append rectangles to the enter selection
+				enterSelection
+					.append('rect')
+					.attr('fill', (d) => (d.data.gender === 'f' ? 'pink' : 'lightblue'))
+					.attr('stroke', 'var(--primary-color)')
+					.attr('x', (d) => parentLeafX0 + d.x0)
+					.attr('y', (d) => parentLeafY0 + d.y0)
+					.attr('width', 5)
+					.attr('height', 5)
+					.transition()
+					.duration(2000)
+					.ease(d3.easeBackInOut)
+					.attr('width', (d) => d.x1 - d.x0)
+					.attr('height', (d) => d.y1 - d.y0)
+					.attr('rx', '5px')
+					.attr('ry', '5px')
+					.style('stroke', 'transparent');
+					.on('mouseover', (event, d) => {
+						const tooltip = document.querySelector('.tooltip');
+						tooltip.style.display = 'block';
+						tooltip.innerHTML = d.data.description;
+
+						// Calculate tooltip position based on mouse coordinates or the element position
+						const x = event.pageX; // or use d.x or any other appropriate value for x position
+						const y = event.pageY; // or use d.y or any other appropriate value for y position
+
+						tooltip.style.left = `${x}px`;
+						tooltip.style.top = `${y}px`;
+					})
+					.on('mouseout', () => {
+						const tooltip = document.querySelector('.tooltip');
+						tooltip.style.display = 'none';
+					});
+			};
+```
+
+Then I finally found the answer on stack overflow: tooltips dont show after a transition....
+[tooltip not showing](https://stackoverflow.com/questions/22645162/d3-when-i-add-a-transition-my-mouseover-stops-working-why)
+
+Then I edited my code and now it did work! Finallyyyy
+
+```js
+// Append rectangles to the enter selection
+				const rects = enterSelection
+					.append('rect')
+					.attr('fill', (d) => (d.data.gender === 'f' ? 'pink' : 'lightblue'))
+					.attr('stroke', 'var(--primary-color)')
+					.attr('x', (d) => parentLeafX0 + d.x0)
+					.attr('y', (d) => parentLeafY0 + d.y0)
+					.attr('width', 5)
+					.attr('height', 5)
+
+				rects
+					.transition()
+					.duration(2000)
+					.ease(d3.easeBackInOut)
+					.attr('width', (d) => d.x1 - d.x0)
+					.attr('height', (d) => d.y1 - d.y0)
+					.attr('rx', '5px')
+					.attr('ry', '5px')
+					.style('stroke', 'transparent');
+
+				rects
+					.on('mouseover', (event, d) => {
+						const tooltip = document.querySelector('.tooltip');
+						tooltip.style.display = 'block';
+						tooltip.innerHTML = d.data.description;
+
+						// Calculate tooltip position based on mouse coordinates or the element position
+						const x = event.pageX; // or use d.x or any other appropriate value for x position
+						const y = event.pageY; // or use d.y or any other appropriate value for y position
+
+						tooltip.style.left = `${x}px`;
+						tooltip.style.top = `${y}px`;
+					})
+					.on('mouseout', () => {
+						const tooltip = document.querySelector('.tooltip');
+						tooltip.style.display = 'none';
+					});
+```
+
+**So happy with my tooltip, see the result. Isnt it stunning?**
+
+![image](https://github.com/Juul03/ID-tech-track-23-24/assets/118166691/45129560-71eb-4fb5-8c13-4d74af1089eb)
+
+
