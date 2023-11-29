@@ -102,6 +102,32 @@ First and foremost, I want to clarify that this application is not intended to m
 # 🍃 Look and feel
 To get that Disney feel, I absolutely had to use the Waltograph Disney typography.
 
+<img src="https://github.com/Juul03/ID-tech-track-23-24/assets/118166691/531713f2-dd02-4c00-99df-cd2f607212f8" width="25%" alt="Waltograph"/>
+
+I wanted it to have the feel of disney, So I tried to find a color pallet with the following moodboard:
+
+<img src="https://github.com/Juul03/ID-tech-track-23-24/assets/118166691/d715b0c5-6176-4af9-802a-eb0e5b2ba150" width="25%" alt="Disney castle"/>
+<img src="https://github.com/Juul03/ID-tech-track-23-24/assets/118166691/42c302b2-4dde-4eed-aa1f-b726d4b60abc" width="20%" alt="Disney castle"/>
+<img src="https://github.com/Juul03/ID-tech-track-23-24/assets/118166691/19e7f16c-0457-474a-a5ef-bf0fe6ba2cab" width="20%" alt="Mickey Mouse"/>
+<img src="https://github.com/Juul03/ID-tech-track-23-24/assets/118166691/0624efd0-0ee2-4c98-9bc6-deda4c6f75d6" width="25%" alt="Mickey Mouse and pooh"/>
+
+I ended up seeing a lot of darker blues and some lighter beige colors. I thought those would be the best combination to get that disney feel, but also create a balance and contrast between the darker and lighter colors. I searched on google for the colorhunt website and found this beauty:
+
+<img src="https://github.com/Juul03/ID-tech-track-23-24/assets/118166691/231f0f9d-1f87-4b58-bd63-3262a8dd4ffa" width="25%" alt="color pallet"/>
+
+[Colorhunt](https://colorhunt.co/palette/1926553876bfe1aa74f3f0ca)
+
 # ✌️ Main interactions
+Things the user should be able to do:
+* Filter through the data in a playfull and meaningfull way
+* Filter on an age group interval (rather than a specific age)
+* Click on data for more information about the specific incident
+
 # 🎨 Interface
+I do not have a design for the way the page should look like. I design while coding. The interface should include the following aspects:
+* A form that lets the user fill in their age and gender
+* A slider which let the user select an age or incidentyear between 2002 and 2022 by interval
+* A big visualisation that shows the incidenttypes hierarchically, maybe in a bubbleplot, maybe a treemap
+
+
 
