@@ -38,6 +38,7 @@
 ## [Week 6 - finishing and polishing](https://github.com/Juul03/ID-tech-track-23-24/wiki/%F0%9F%93%85-Week-6)
 * ✏️ [Refactoring](https://github.com/Juul03/ID-tech-track-23-24/wiki/%F0%9F%93%85-Week-6#refactoring)
 * 🚀 [Deployment part 2](https://github.com/Juul03/ID-tech-track-23-24/wiki/%F0%9F%93%85-Week-6#deployment)
+* 🎉 [Tooltip fixed](https://github.com/Juul03/ID-tech-track-23-24/wiki/%F0%9F%93%85-Week-6#tooltip-issue-fixed)
 ## Meta 
 * 🤓 [Reflection](https://github.com/Juul03/ID-tech-track-23-24/wiki/reflection)
 * 🍗 [Resources](https://github.com/Juul03/ID-tech-track-23-24/wiki/resources)
